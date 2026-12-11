@@ -16,12 +16,12 @@ Data Analyst at **FreightWise** and Computer Science graduate of the **Universit
  
 **Commercial Operations Analyst (Data Analyst), FreightWise**  
 *Jun 2026 - Present*
+
+**Software Engineer, The Marcus-Levi Group**  
+*Aug 2025 - May 2026*
  
 **Quality Management Systems Data Analyst Intern, Amcor**  
 *May 2025 - Aug 2025*
- 
-**Lab Research Assistant, UTK Department of Biochemistry & Cellular and Molecular Biology**  
-*Mar 2024 - Aug 2024*
  
 ## Education and Certificates
  
